@@ -1,0 +1,140 @@
+.container-fluid{
+    background-color:#ff6b81 ;
+}
+button{
+    background-color: white;
+}
+.container button{
+    width: 150px;
+}
+.container button i{
+    float: left;    
+    font-size: large;
+}
+p{
+    color: #ff6b81;
+}
+h1{
+    color: black;
+}
+.row{
+    margin: 10px;
+}
+.box{
+    background-color: azure;
+}
+.boxx h1{
+    color: #ff6b81;
+}
+.box2 button{
+    background-color: #ff6b81;
+    width: 150px;
+}
+.box2 i{
+    color: #ff6b81;
+    /* margin-top: 50px; */
+    margin-right: 20px;
+    font-size: larger;
+}
+.box3 i{
+    /* margin-top: 50px; */
+    font-size: larger;
+    margin-left: 20px;
+    /* background-color: #ff6b81; */
+    color:#ff6b81 ;
+}
+.box3 h1, p,button{
+ margin-left:20px ;
+}
+.box3 button{
+    background-color: #ff6b81;
+    width: 150px;
+
+}
+.box4{
+    background-color: #ff6b81;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.box6 button{
+    background-color: black;
+    width: 200px;
+}
+.box6{
+    background-color: white;
+    margin: 5px;
+}
+.box7 h6{
+    color: #ff6b81;
+}
+.box7 .card{
+margin: 40px;
+}
+.fa-brands{
+    float: right;
+    margin-left: 3px;
+}
+.box8 img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+margin-left: 500px;
+margin-bottom: 10px;
+}
+.box9{
+    background-color: #ff6b81;
+}
+.box9 button{
+    width: 200px;
+    height: 50px;
+    /* background-color: white; */
+    margin: 10px;
+    align-items: center;
+}
+.box10 h6{
+    color: #ff6b81;
+}
+.box10 p{
+    color: gray;
+}
+.box10{
+    background-color: whitesmoke;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.box11{
+    background-color: rgb(14, 14, 41);
+}
+.box11 .fa-brands{
+margin-right: 10px;
+text-decoration: none;
+background-color: white;
+float: left;}
+.box13{
+    border: 2px solid gray;
+    margin-bottom: 100px;
+    margin-top: 50px;
+}
+.box13 button{
+    height: 40px;
+    background-color: #ff6b81;
+}
+.box13 input{
+width: 300px;
+height: 40px;
+background-color: darkgray;
+color: white;
+}
+.box10 .imagee{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+.box6 i{
+    color: #ff6b81;
+}
+.box5{
+    color: #ff6b81;
+}
